@@ -1,0 +1,76 @@
+.Login-contenido {
+  background-color: #28024e;
+  min-height: calc(100vh - 160px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.Login-card {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.Login-titulo {
+  font-size: 1.8rem;
+  color: orange;
+  margin-bottom: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Login-formulario input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.Login-boton-local {
+  background-color: #8546b9;
+  color: white;
+  border: none;
+  padding: 12px 0;
+  width: 100%;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.Login-boton-local:hover {
+  background-color: #5c2887;
+}
+
+.Texto-registro {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: darkslategray;
+}
+
+input {
+  margin-left: -3%;
+}
+
+.Redir-regist {
+  color: #fff;
+  background-color: #a044b5;
+  padding: 5px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-left: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.Redir-regist:hover {
+  background-color: #752a86;
+}

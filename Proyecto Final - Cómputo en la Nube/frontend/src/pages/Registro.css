@@ -1,0 +1,68 @@
+.Registro-contenedor {
+  background-color: #28024e;
+  min-height: calc(100vh - 160px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.Registro-principal {
+  width: 100%;
+  max-width: 400px;
+}
+
+.Registro {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.Registro h1 {
+  color: orange;
+  margin-bottom: 25px;
+}
+
+.Registro-input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.Registro-boton {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.Registro-boton:hover {
+  background-color: #5500a8;
+}
+
+.Registro-redireccion {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: darkslategray;
+}
+
+.Registro-link {
+  color: #6a0dad;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.Registro-link:hover {
+  text-decoration: underline;
+}

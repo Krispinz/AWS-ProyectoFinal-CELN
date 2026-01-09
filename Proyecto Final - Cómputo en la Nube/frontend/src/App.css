@@ -1,0 +1,155 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #6612ab;
+}
+
+#root {
+  height: 100%;
+}
+
+.App-contenedor {
+  background-color: #28024e;
+}
+
+.App-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #500387;
+  min-height: -30px;
+  height: auto;
+}
+
+.Cabecera-izquierda {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+}
+
+.App-logo {
+  height: 50px;
+}
+
+.leyenda-pagprincipal {
+  font-size: 20px;
+  margin-top: 3px;
+  padding: 0 0 0 15px;
+  margin: auto;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: normal;
+  color: black;
+}
+
+.Cabecera-derecha {
+  display: flex;
+  gap: 10px;
+}
+
+.App-principal {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  margin-bottom: 5%;
+  padding-bottom: 110px;
+}
+
+.App-contenido {
+  background-image: url('https://i.ytimg.com/vi/3n8F6FSKD38/maxresdefault.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  font-size: 2rem;
+  flex-direction: column;
+  padding-top: 60px;
+}
+
+.App-contenido h1 {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-size: 3rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  margin: 0;
+}
+
+p {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-size: 1.5rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.p-subtitulo {
+  position: relative;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: xx-large;
+  color: white;
+}
+
+button {
+  background-color:#6003ad;
+  color: white;
+  border: none;
+  padding: 15px 32px;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #5903a0;
+}
+
+.Login-boton {
+  background-color: #7a05db;
+}
+
+.Logout-boton {
+  background-color: #9b0e0e;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.Logout-boton:hover {
+  background-color: #b21616;
+}
+
+.App-pie {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #500387;
+  color: white;
+  text-align: center;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  z-index: 10;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.4);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+  line-height: 1.2;
+}
+
+.App-pie-contenido {
+  font-size: 1.1rem;
+  margin: 2px 0;
+}
+
+.InfoSobEstSit {
+  color: rgb(211, 211, 211);
+}
